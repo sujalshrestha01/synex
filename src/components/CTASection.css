@@ -1,0 +1,259 @@
+/* Scroll Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Main Section */
+.cta-section {
+  padding: 150px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Title Styles */
+.cta-title {
+  font-size: 4.5rem;
+  color: white;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.title-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.title-regular {
+  font-weight: 700;
+}
+
+.title-italic {
+  font-style: italic;
+  font-weight: 400;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+/* Buttons Container */
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Button Base Styles */
+.cta-btn {
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 18px 36px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+/* Primary Button (White with circle) */
+.cta-btn.primary {
+  background: white;
+  color: #1e293b;
+  padding: 12px 12px 12px 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cta-btn.primary:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Text Slide Up Animation on Hover */
+.btn-text {
+  white-space: nowrap;
+  display: inline-block;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-text.hovered {
+  animation: textSlideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes textSlideUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  51% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Arrow Circle (for primary button) */
+.arrow-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+/* Arrow Slide Right Animation */
+.arrow-icon {
+  stroke: white !important;
+  color: white !important;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.arrow-icon path {
+  stroke: white !important;
+}
+
+.arrow-icon.hovered {
+  animation: arrowSlideRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes arrowSlideRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(25px);
+    opacity: 0;
+  }
+  51% {
+    transform: translateX(-25px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Secondary Button (Transparent with border) */
+.cta-btn.secondary {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+}
+
+.cta-btn.secondary:hover {
+  background: transparent;
+}
+
+/* Secondary Button Arrow - Same Slide Right Animation */
+.arrow-icon-secondary {
+  stroke: white !important;
+  color: white !important;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.arrow-icon-secondary path {
+  stroke: white !important;
+}
+
+.arrow-icon-secondary.hovered {
+  animation: arrowSlideRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 80px 20px;
+  }
+
+  .cta-title {
+    font-size: 2.8rem;
+    margin-bottom: 40px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
+    max-width: 400px;
+  }
+
+  .cta-btn.primary {
+    padding: 12px 12px 12px 24px;
+  }
+
+  .btn-text {
+    font-size: 1rem;
+  }
+
+  .arrow-circle {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-section {
+    padding: 60px 20px;
+  }
+
+  .cta-title {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+  }
+
+  .cta-btn {
+    font-size: 1rem;
+    padding: 14px 28px;
+  }
+
+  .cta-btn.primary {
+    padding: 10px 10px 10px 20px;
+  }
+
+  .arrow-circle {
+    width: 40px;
+    height: 40px;
+  }
+}

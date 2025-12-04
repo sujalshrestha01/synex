@@ -1,0 +1,257 @@
+@keyframes fadeInUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(40px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.fade-in-up { 
+  animation: fadeInUp 0.8s ease-out forwards; 
+}
+
+.testimonials-header,
+.testimonials-grid, 
+.faq-header, 
+.faq-item { 
+  opacity: 0; 
+}
+
+.testimonials-page {
+  background-color: #f8f9fa;
+  padding-top: 80px;
+  margin: 0;
+}
+
+.testimonials-container { 
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.testimonials-header { 
+  text-align: center; 
+  margin-bottom: 70px; 
+}
+
+.testimonials-header h1 { 
+  font-size: 4rem; 
+  color: #1e293b; 
+  font-weight: 700; 
+  margin-bottom: 16px; 
+  line-height: 1.15; 
+}
+
+.testimonials-header h1 .love-text { 
+  display: block; 
+  font-weight: 700;
+}
+
+.testimonials-header h1 .recommend-text { 
+  display: block;
+  font-style: italic; 
+  font-weight: 300; 
+  color: #1e293b; 
+  font-family: 'Georgia', 'Times New Roman', serif;
+  margin-top: 4px;
+}
+
+.subtitle { 
+  color: #64748b; 
+  font-size: 1.15rem; 
+  margin-top: 18px;
+  font-weight: 400;
+}
+
+.testimonials-grid { 
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 30px; 
+  margin-top: 40px; 
+}
+
+.testimonial-card { 
+  background: white; 
+  border-radius: 20px; 
+  padding: 0; 
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06); 
+  display: flex; 
+  flex-direction: column; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+  overflow: hidden;
+}
+
+.client-image { 
+  width: 100%; 
+  height: 320px;
+  object-fit: cover; 
+  object-position: center 30%;
+  margin-bottom: 0; 
+}
+
+.testimonial-card:nth-child(3) .client-image {
+  object-position: center 48%;
+  transform: scale(0.95);
+}
+
+.testimonial-text { 
+  color: #1e293b; 
+  font-size: 1.05rem; 
+  line-height: 1.65; 
+  font-weight: 500; 
+  padding: 24px 28px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.faq-section { 
+  margin-top: 100px;
+  padding-bottom: 80px;
+}
+
+.faq-header h2 { 
+  font-size: 4rem; 
+  color: #1e293b; 
+  font-weight: 700; 
+  line-height: 1.15; 
+  text-align: center; 
+  margin-bottom: 70px; 
+}
+
+.faq-header h2 .questions-text { 
+  display: block; 
+  font-weight: 700;
+}
+
+.faq-header h2 .answered-text { 
+  font-style: italic; 
+  font-weight: 400; 
+  color: #1e293b; 
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.faq-container { 
+  max-width: 900px; 
+  margin: 0 auto; 
+}
+
+.faq-item { 
+  background: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%); 
+  border-radius: 12px; 
+  margin-bottom: 16px; 
+  overflow: hidden; 
+  transition: all 0.3s ease; 
+}
+
+.faq-question { 
+  width: 100%; 
+  padding: 24px 30px; 
+  background: none; 
+  border: none; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  cursor: pointer; 
+  font-size: 1.1rem; 
+  font-weight: 600; 
+  color: #1e293b; 
+  text-align: left;
+}
+
+.faq-question:hover { 
+  color: #4f46e5; 
+}
+
+.faq-icon { 
+  transition: transform 0.3s ease; 
+  color: #64748b;
+  flex-shrink: 0;
+  margin-left: 15px;
+}
+
+.faq-item.active .faq-icon { 
+  transform: rotate(180deg); 
+  color: #4f46e5; 
+}
+
+.faq-answer { 
+  max-height: 0; 
+  overflow: hidden; 
+  transition: max-height 0.3s ease, padding 0.3s ease; 
+}
+
+.faq-item.active .faq-answer { 
+  max-height: 500px; 
+  padding: 0 30px 24px 30px; 
+}
+
+.faq-answer p { 
+  color: #475569; 
+  font-size: 1rem; 
+  line-height: 1.7; 
+}
+
+@media (max-width: 768px) {
+  .testimonials-page {
+    padding-top: 50px;
+  }
+
+  .testimonials-header h1 { 
+    font-size: 2.8rem; 
+  }
+  
+  .testimonials-grid { 
+    grid-template-columns: 1fr; 
+  }
+  
+  .testimonial-text { 
+    padding: 20px 24px; 
+    font-size: 1rem; 
+  }
+  
+  .faq-header h2 { 
+    font-size: 2.8rem; 
+  }
+  
+  .faq-question { 
+    padding: 20px; 
+    font-size: 1rem; 
+  }
+  
+  .faq-item.active .faq-answer { 
+    padding: 0 20px 20px 20px; 
+  }
+
+  .faq-section {
+    margin-top: 70px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials-header h1 { 
+    font-size: 2.2rem; 
+  }
+  
+  .subtitle { 
+    font-size: 1rem; 
+  }
+  
+  .testimonials-grid { 
+    gap: 20px; 
+  }
+  
+  .faq-header h2 { 
+    font-size: 2.2rem; 
+  }
+
+  .testimonial-text {
+    font-size: 0.95rem;
+    padding: 18px 22px;
+  }
+}
